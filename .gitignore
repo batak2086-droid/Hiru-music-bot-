@@ -1,0 +1,5 @@
+.env
+.venv/
+ntgcalls_full/
+ntg_source/
+source/
